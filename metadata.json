@@ -1,0 +1,8 @@
+{
+  "name": "Gemini Zombie Hunter FPS",
+  "description": "A high-octane first-person shooter with zombie waves, featuring real-time survival news via Gemini Search, tactical image analysis, and AI-generated voice alerts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
